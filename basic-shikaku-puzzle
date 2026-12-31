@@ -112,9 +112,9 @@ HTML
     <footer>
       <span>Mergen Games</span>
       <div>
-        <a href="https://sites.google.com/view/basictictactoe2playerxoxpp/ana-sayfa" rel="noopener noreferrer">Terms and Conditions</a>
+        <a href="./basic-shikaku-puzzle-terms-and-conditions.html">Terms and Conditions</a>
         &nbsp;&middot;&nbsp;
-        <a href="https://sites.google.com/view/basicshikakupuzzleterms/ana-sayfa" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="./basic-shikaku-puzzle-privacpolicy.html">Privacy Policy</a>
       </div>
     </footer>
   </div>
