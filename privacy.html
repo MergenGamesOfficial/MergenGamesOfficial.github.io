@@ -4,118 +4,258 @@ HTML
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Mergen Games</title>
+  <meta name="description" content="Privacy Policy for Basic Shikaku Puzzle by Mergen Games.">
+  <title>Privacy Policy — Basic Shikaku Puzzle</title>
   <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 760px;
-      margin: 48px auto;
-      padding: 0 20px;
-      line-height: 1.65;
-      color: #1f2937;
+      background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
     }
-    h1, h2 {
-      color: #111827;
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 56px 20px 40px;
     }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      letter-spacing: -0.02em;
+    }
+
+    .effective-date {
+      color: var(--accent);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    .policy-card {
+      padding: 28px 30px;
+      background: rgba(30, 41, 59, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      margin: 28px 0 10px;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    h2:first-of-type {
+      margin-top: 20px;
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: #e2e8f0;
+      font-size: 0.97rem;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
     a {
-      color: #2563eb;
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    footer a {
+      color: var(--muted);
+    }
+
+    footer a:hover {
+      color: var(--text);
     }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p><strong>Effective Date:</strong> December 24, 2026</p>
-  <p><strong>Developer:</strong> Mergen Games (<strong>Shikaku Puzzle</strong>)</p>
+  <div class="container">
+    <a class="back-link" href="./basic-shikaku-puzzle.html">&larr; Back to Basic Shikaku Puzzle</a>
 
-  <p>
-    The full game privacy policy is published at:
-    <a href="https://sites.google.com/view/basicshikakupuzzleprivacypolic/ana-sayfa">
-      https://sites.google.com/view/basicshikakupuzzleprivacypolic/ana-sayfa
-    </a>
-  </p>
+    <h1>Privacy Policy</h1>
+    <span class="effective-date">Effective Date: 2026-12-31</span>
 
-  <h2>1. Information We Collect</h2>
-  <p>
-    Depending on the features you use, <strong>Shikaku Puzzle</strong> and our web presence at
-    <a href="https://mergengamesofficial.github.io/">https://mergengamesofficial.github.io/</a>
-    may process basic authentication identifiers (such as Google sign-in account details when requested),
-    app diagnostics, crash logs, and advertising/analytics identifiers (for example, via AdMob or
-    platform services).
-  </p>
+    <div class="policy-card">
+      <p>
+        This privacy policy applies to the <strong>Basic Shikaku Puzzle</strong> app for mobile devices, together with any related services operated by <strong>Mergen Games</strong> (collectively, the "Application"). Mergen Games is hereby referred to as the "Service Provider".
+      </p>
 
-  <h2>2. How We Use Information</h2>
-  <p>
-    We use information strictly to provide core gameplay, authenticate sessions, maintain security,
-    fix bugs, and comply with applicable legal obligations.
-  </p>
+      <h2>1. Information Collection and Use</h2>
+      <p>The Application collects information when you download and use it, including:</p>
+      <ul>
+        <li>Your device's Internet Protocol (IP) address</li>
+        <li>The screens of the Application you visit, the date and time of your visit, and the time spent in the Application</li>
+        <li>Your mobile operating system, device model, and crash/diagnostic/performance information (including crash reports collected via Firebase Crashlytics without attaching your name, email, or personal identifiers)</li>
+      </ul>
+      <p>If you connect Google Play Games Services or use online features (cloud saves, achievements, and leaderboards), the Application may also process:</p>
+      <ul>
+        <li>Your Google Play Games player profile/ID and game progress (solved level ranges, cups/scores, streaks, hints used, summary statistics, and app settings stored in your Play Games Saved Games)</li>
+        <li>Legacy account association (only for returning players migrating or deleting older Firebase cloud saves from prior app versions)</li>
+        <li>Advertising ID (via Google AdMob, subject to your consent choices and device settings)</li>
+      </ul>
+      <p>
+        <strong>Please note:</strong> When you participate in Google Play Games Leaderboards, your Play Games profile name and total cups score may be visible to other players according to your Google Play Games privacy settings.
+      </p>
 
-  <h2>3. Third-Party Services</h2>
-  <p>
-    Our games and pages may interact with third-party providers such as Google Play Services,
-    Google Authentication, and advertising networks under their respective privacy policies.
-  </p>
+      <h2>2. Cookies and Tracking Technologies</h2>
+      <p>
+        The Application itself does not use browser cookies, but its third-party SDKs (such as Google AdMob and Firebase) may use SDK identifiers, advertising IDs, local storage, and similar technologies to support core functionality, crash diagnostics, fraud prevention, and advertising delivery. Where required by applicable law (including in the EEA, UK, and Switzerland), the Service Provider requests your consent via Google's User Messaging Platform (UMP) before using non-essential or personalized advertising technologies. You can review or update your consent preferences at any time via Privacy Options in Settings.
+      </p>
 
-  <h2>4. Data Retention and Deletion</h2>
-  <p>
-    You may request access to, correction of, or deletion of data associated with your account by
-    contacting us at <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a>.
-  </p>
+      <h2>3. How We Use Information</h2>
+      <p>The Service Provider uses the information described above to:</p>
+      <ul>
+        <li>Provide, maintain, and synchronize your game progress and statistics across sessions and devices via Google Play Games Saved Games</li>
+        <li>Operate Google Play Games achievements and leaderboards</li>
+        <li>Migrate or clean up legacy cloud backup data from earlier versions of the Application when applicable</li>
+        <li>Diagnose crashes, fix bugs, and improve application stability and performance via Firebase Crashlytics and Firebase Analytics</li>
+        <li>Serve ads (including rewarded ads for optional hints and streak shields) and comply with consent preferences</li>
+        <li>Prevent abuse, respond to support requests, and comply with legal obligations</li>
+      </ul>
+      <p>The Service Provider does not send unsolicited marketing emails.</p>
 
-  <h2>5. Contact</h2>
-  <p>
-    For privacy questions, email <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a>.
-  </p>
+      <h2>4. Third-Party Service Providers and Data Sharing</h2>
+      <p>The Application uses third-party services that process data under their own privacy policies:</p>
+      <ul>
+        <li>Google Play Services &amp; Google Play Games Services: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        <li>Google Firebase (Google Analytics for Firebase &amp; Firebase Crashlytics, plus Authentication &amp; Cloud Firestore solely for legacy backup migration/deletion): <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+        <li>Google AdMob: <a href="https://support.google.com/admob/answer/6128543?hl=tr" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/answer/6128543?hl=tr</a></li>
+      </ul>
+      <p>These service providers may receive device identifiers, IP addresses, advertising IDs, crash stack traces, authentication tokens, and gameplay data as needed to operate their services.</p>
+      <p>The Service Provider may also disclose information:</p>
+      <ul>
+        <li>As required by law, such as to comply with a subpoena or similar legal process</li>
+        <li>When acting in good faith to protect rights, user safety, investigate fraud or cheating, or respond to a government request</li>
+        <li>To trusted service providers operating on behalf of the Service Provider under appropriate data protection terms</li>
+      </ul>
 
-  <p><a href="/">Back to Home</a></p>
-</body>
-</html>
-3. terms.html
-HTML
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terms of Service - Mergen Games</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 760px;
-      margin: 48px auto;
-      padding: 0 20px;
-      line-height: 1.65;
-      color: #1f2937;
-    }
-    h1, h2 {
-      color: #111827;
-    }
-    a {
-      color: #2563eb;
-    }
-  </style>
-</head>
-<body>
-  <h1>Terms of Service</h1>
-  <p><strong>Effective Date:</strong> December 24, 2026</p>
+      <h2>5. Optional Local Notifications</h2>
+      <p>
+        If you opt in to the optional daily streak reminder, reminders are scheduled strictly on your device using Android system alarms. These notifications are off by default, can be disabled at any time in Settings or Android system settings, and do not transmit personal data to external servers.
+      </p>
 
-  <p>
-    The full terms and conditions for the game are published at:
-    <a href="https://sites.google.com/view/basicshikakupuzzleterms/ana-sayfa">
-      https://sites.google.com/view/basicshikakupuzzleterms/ana-sayfa
-    </a>
-  </p>
+      <h2>6. International Data Transfers</h2>
+      <p>
+        The Service Provider or its third-party service providers may transfer and process personal data in countries outside your country of residence, including outside the European Economic Area (EEA) and the United Kingdom. Where applicable law requires safeguards, transfers rely on appropriate mechanisms such as European Commission-approved Standard Contractual Clauses (SCCs), adequacy decisions, or other legally recognized transfer mechanisms.
+      </p>
 
-  <p>
-    By accessing <a href="https://mergengamesofficial.github.io/">https://mergengamesofficial.github.io/</a>
-    or playing <strong>Shikaku Puzzle</strong> by Mergen Games, you agree to use the services lawfully
-    and without interfering with their operation.
-  </p>
+      <h2>7. Your Rights</h2>
+      <p>
+        Depending on your jurisdiction, you may have the right to access, correct, export, restrict, object to, or delete your personal data held by the Service Provider, and to withdraw consent at any time where processing is based on consent (without affecting prior lawful processing). To exercise these rights, contact <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a>.
+      </p>
 
-  <h2>Contact</h2>
-  <p>
-    Questions or support requests: <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a>.
-  </p>
+      <h2>8. California Privacy Rights (CCPA/CPRA)</h2>
+      <p>
+        If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information for cross-context behavioral advertising, and the right to non-discrimination for exercising these rights. You can manage ad consent preferences in Settings (Privacy Options) or device ad settings, and contact <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a> to exercise your CCPA/CPRA rights.
+      </p>
 
-  <p><a href="/">Back to Home</a></p>
+      <h2>9. Opt-Out Rights</h2>
+      <p>
+        You can stop further local data collection by uninstalling the Application. Uninstalling stops new data collection from your device, though it does not automatically delete data already stored in cloud services. You may reset your app data directly in Settings or request deletion by emailing <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a>.
+      </p>
+
+      <h2>10. Data Retention Policy</h2>
+      <p>Personal data is retained only as long as necessary for the purposes described in this policy:</p>
+      <ul>
+        <li><strong>App Cloud Save Data (Google Play Games Saved Games &amp; any remaining legacy Firebase records):</strong> Retained until you delete your data via the in-app "Delete Personal Data" option or submit a deletion request, unless longer retention is required by law</li>
+        <li><strong>Play Games Leaderboard &amp; Achievement Records:</strong> Retained and managed under your Google Play Games profile settings</li>
+        <li><strong>Crash &amp; Analytics Diagnostic Data (Firebase Crashlytics &amp; Analytics):</strong> Retained according to Google Firebase's retention policies (typically up to 90 days for Crashlytics crash reports and up to 24 months for Analytics data unless required longer by law)</li>
+        <li><strong>Legal Compliance Records:</strong> Retained only as long as required by applicable law</li>
+      </ul>
+
+      <h2>11. Data Deletion</h2>
+      <p>
+        You can permanently erase your local game progress, statistics, streaks, app cloud backup (Play Games Saved Games snapshot), any legacy Firebase cloud records, and reset on-device Firebase Analytics instance data and pending Crashlytics reports at any time using the "Delete Personal Data" option inside the Application's Settings menu. Note that achievements and leaderboard scores stored directly in your Google Play Games profile cannot be deleted from inside the Application and can be managed in your Google Play Games / Google Account settings. You may also request assistance with personal data deletion by emailing <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a>.
+      </p>
+
+      <h2>12. Children</h2>
+      <p>
+        The Application is not intended for children under 16 years of age, or such higher age as required by applicable law. The Service Provider does not knowingly solicit or collect personal information from children under 16 in violation of applicable law. If you are a parent or guardian and believe a child has provided personal information, please contact <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a> so that it can be promptly deleted.
+      </p>
+
+      <h2>13. Security &amp; Data Breach Notification</h2>
+      <p>
+        The Service Provider uses technical, electronic, and procedural safeguards (including encrypted HTTPS/TLS connections and restricted cloud access rules) to protect personal data. If a data breach affects your personal data, the Service Provider will notify you and relevant authorities as required by applicable law.
+      </p>
+
+      <h2>14. Changes to This Policy</h2>
+      <p>
+        The Service Provider may update this Privacy Policy from time to time. Material changes will be reflected by posting the updated Privacy Policy with a new effective date, and where required by law, renewed consent will be obtained before changes take effect. Previous versions are available upon request at <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a>.
+      </p>
+
+      <h2>15. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or our privacy practices, please contact Mergen Games at <a href="mailto:mergengamesofficial@gmail.com">mergengamesofficial@gmail.com</a>.
+      </p>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Mergen Games</span>
+      <div>
+        <a href="./index.html">Home</a>
+        &nbsp;&middot;&nbsp;
+        <a href="https://sites.google.com/view/basicshikakupuzzleterms/ana-sayfa" rel="noopener noreferrer">Terms and Conditions</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
